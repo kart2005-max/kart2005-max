@@ -4,7 +4,7 @@
 
 <br />
 
-<img src="./ninja-way.svg?v=6" alt="My Ninja Way — What I Build" width="100%" />
+<img src="./ninja-way.svg?v=7" alt="My Ninja Way — What I Build" width="100%" />
 
 <br />
 
