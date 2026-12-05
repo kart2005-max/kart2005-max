@@ -1,18 +1,18 @@
 <div align="center">
 
-<img src="./hero.svg?v=2" alt="Karthikeya Enuguru — Animated Hero &amp; Naruto Sage Mode" width="100%" />
+<img src="./hero.svg?v=3" alt="Karthikeya Enuguru — Animated Hero &amp; Naruto Sage Mode" width="100%" />
 
 <br />
 
-<img src="./about-life.svg?v=2" alt="What I Build &amp; Hobbies Carousel" width="100%" />
+<img src="./about-life.svg?v=3" alt="What I Build &amp; Hobbies Carousel" width="100%" />
 
 <br />
 
-<img src="./stack.svg?v=2" alt="Orbiting Tech Stack" width="100%" />
+<img src="./stack.svg?v=3" alt="Orbiting Tech Stack" width="100%" />
 
 <br />
 
-<img src="./id-dashboard.svg?v=2" alt="Developer ID Badge &amp; Live Dashboard" width="100%" />
+<img src="./id-dashboard.svg?v=3" alt="Developer ID Badge &amp; Live Dashboard" width="100%" />
 
 </div>
 
@@ -41,6 +41,6 @@
 
 <div align="center">
   <a href="https://github.com/kart2005-max">
-    <img src="./connect.svg?v=2" alt="Connect with Karthikeya Enuguru" width="100%" />
+    <img src="./connect.svg?v=3" alt="Connect with Karthikeya Enuguru" width="100%" />
   </a>
 </div>
