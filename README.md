@@ -4,7 +4,7 @@
 
 <br />
 
-<img src="./about-life.svg?v=3" alt="What I Build &amp; Hobbies Carousel" width="100%" />
+<img src="./about-life.svg?v=4" alt="My Ninja Way &amp; Hobbies Carousel" width="100%" />
 
 <br />
 
