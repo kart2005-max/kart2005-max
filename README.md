@@ -4,7 +4,11 @@
 
 <br />
 
-<img src="./about-life.svg?v=4" alt="My Ninja Way &amp; Hobbies Carousel" width="100%" />
+<img src="./ninja-way.svg?v=5" alt="My Ninja Way — What I Build" width="100%" />
+
+<br />
+
+<img src="./off-clock.svg?v=5" alt="Off-Clock Loop &amp; Hobbies" width="100%" />
 
 <br />
 
