@@ -4,7 +4,7 @@
 
 <p>
   <a href="https://kart2005-max.github.io/portfolio/">
-    <img src="https://img.shields.io/badge/%E2%96%B6_PLAY_NINJA_THEME-Interactive_Portfolio-ff7a00?style=for-the-badge&labelColor=0d0e16" alt="Play Ninja Theme" />
+    <img src="https://img.shields.io/badge/%E2%96%B6_Ninja_Theme-Play-ff7a00?style=flat&labelColor=0d0e16" alt="Play Ninja Theme" />
   </a>
 </p>
 
