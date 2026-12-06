@@ -32,7 +32,7 @@
 
 | Project | Stack | Description | Link |
 | :--- | :--- | :--- | :--- |
-| **voice-emotion** | Python · Audio AI | Real-time voice emotion recognition &amp; acoustic analysis | [View Repo](https://github.com/kart2005-max/voice-emotion) |
+| **voice-emotion-ai** | Python · Audio AI | Real-time voice emotion recognition &amp; acoustic analysis | [View Repo](https://github.com/kart2005-max/voice-emotion-ai) |
 | **PROJECT-FORESIGHT-NEW1** | Python · ML | Real-time predictive intelligence &amp; foresight pipeline | [View Repo](https://github.com/kart2005-max/PROJECT-FORESIGHT-NEW1) |
 | **Sovereign-ID** | HTML · CSS · Web | Decentralized &amp; sovereign digital identity interface | [View Repo](https://github.com/kart2005-max/Sovereign-ID) |
 | **contact-cards** | React · JavaScript | Single Page Application for dynamic contact card creation | [View Repo](https://github.com/kart2005-max/contact-cards) |
